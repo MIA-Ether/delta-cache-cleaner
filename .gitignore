@@ -1,0 +1,32 @@
+# Windows
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Windows temporary files
+
+*.tmp
+*.temp
+
+# Logs
+
+*.log
+
+# IDE / Editor
+
+.vscode/
+.idea/
+
+# OS generated files
+
+.DS_Store
+
+# Backup files
+
+*.bak
+*.old
+
+# Personal files
+
+*.local
